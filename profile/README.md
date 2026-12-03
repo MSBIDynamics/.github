@@ -38,22 +38,6 @@ We investigate the microbial ecosystem of the human respiratory tract and its in
 
 ---
 
-## Featured Software & Resources
-
-Our open-source projects provide computational tools, workflows, and resources for reproducible systems biology research.
-
-<div align="center">
-
-| Project | Description |
-|:---:|---|
-| [**NCMW**](https://github.com/MSBIDynamics) | Nasal community metabolic modeling |
-| [**MCC**](https://github.com/MSBIDynamics) | Automated mass and charge curation |
-| [**AGAR**](https://github.com/MSBIDynamics) | Automated GEM reconstruction and quality control |
-| [**VBOF**](https://github.com/MSBIDynamics) | Viral biomass objective function modeling |
-
-</div>
-
----
 
 ## Collaboration
 
