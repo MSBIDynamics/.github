@@ -1,55 +1,70 @@
-# Mathematical Systems Biology of Infection Dynamics (MSBID)
 
-**Understanding infection dynamics through mathematical modeling, systems biology, and artificial intelligence.**
+<div align="center">
 
-The **Mathematical Systems Biology of Infection Dynamics (MSBID)** is a research group at [Justus Liebig University Giessen (JLU)](https://www.uni-giessen.de/), established in June 2024.
+# MSBIDynamics
 
-We investigate the microbial ecosystem of the human respiratory tract, from the nose to the mouth and throat, and its interactions with the host. Our research focuses on understanding how bacteria, bacteriophages, and respiratory viruses interact with one another and influence microbial community structure, host metabolism, and susceptibility to infection.
+### Mathematical Systems Biology of Infection Dynamics
 
-We develop computational and mathematical approaches to reconstruct, integrate, and analyze microbial, viral, and host metabolic systems. By combining genome-scale metabolic modeling, constraint-based analysis, dynamic modeling, machine learning, and AI, we aim to understand complex infection processes and generate testable biological hypotheses.
+**Justus Liebig University Giessen · Germany**
+
+*Understanding infection dynamics through mathematical modeling, systems biology, and artificial intelligence.*
+
+[![Website](https://img.shields.io/badge/Website-JLU-005B8E?style=for-the-badge)](https://www.uni-giessen.de/de/fbz/fb08/Inst/msbid)
+[![GitHub](https://img.shields.io/badge/GitHub-MSBIDynamics-181717?style=for-the-badge&logo=github)](https://github.com/MSBIDynamics)
+
+</div>
+
+---
 
 ## Research Areas
 
-- **Respiratory Microbiome:** Understanding microbial community composition, metabolic interactions, and ecological dynamics across the upper respiratory tract.
-- **Genome-Scale Metabolic Modeling:** Reconstruction, refinement, standardization, and analysis of genome-scale metabolic models (GEMs).
-- **Host–Pathogen Interactions:** Integrating host and pathogen metabolism to investigate infection-associated metabolic changes.
-- **Viral Metabolic Modeling:** Developing viral biomass objective functions (VBOFs) and computational frameworks to study viral replication and host metabolic responses.
-- **Phage–Bacteria Interactions:** Exploring bacteriophage–bacteria metabolic interactions and their potential applications in precision antimicrobials.
-- **AI and Machine Learning:** Integrating data-driven approaches with mechanistic models to investigate infection dynamics and identify biological patterns.
+<div align="center">
 
-## Software and Computational Resources
+`SYSTEMS BIOLOGY` `GENOME-SCALE MODELS` `MICROBIOME`
+`HOST–PATHOGEN` `VIRAL METABOLISM` `AI & MACHINE LEARNING`
 
-We develop and maintain open-source software, computational workflows, and databases to support reproducible research in systems biology and infection modeling.
+</div>
 
-Our repositories cover:
+We investigate the microbial ecosystem of the human respiratory tract and its interactions with the host. Our research combines genome-scale metabolic modeling, microbial community modeling, mathematical approaches, and machine learning to understand infection dynamics.
 
-- Genome-scale metabolic model reconstruction and quality control
-- Mass and charge curation of metabolic models
-- Microbial community metabolic modeling
-- Host–pathogen and virus–host metabolic modeling
-- Viral biomass reconstruction and analysis
-- Computational analysis of microbial interactions
+| Research direction | Focus |
+|---|---|
+| Respiratory microbiome | Microbial communities and ecological dynamics |
+| Metabolic modeling | GEM reconstruction, curation and analysis |
+| Host–pathogen interactions | Integration of host and pathogen metabolism |
+| Viral metabolism | Viral biomass objective functions |
+| Phage–bacteria interactions | Microbial interactions and phage applications |
+| AI and machine learning | Data-driven and mechanistic modeling |
 
-Explore our repositories below to discover our tools, workflows, and research resources.
+---
+
+## Featured Software & Resources
+
+Our open-source projects provide computational tools, workflows, and resources for reproducible systems biology research.
+
+<div align="center">
+
+| Project | Description |
+|:---:|---|
+| [**NCMW**](https://github.com/MSBIDynamics) | Nasal community metabolic modeling |
+| [**MCC**](https://github.com/MSBIDynamics) | Automated mass and charge curation |
+| [**AGAR**](https://github.com/MSBIDynamics) | Automated GEM reconstruction and quality control |
+| [**VBOF**](https://github.com/MSBIDynamics) | Viral biomass objective function modeling |
+
+</div>
+
+---
 
 ## Collaboration
 
 We welcome collaborations with researchers in bioinformatics, systems biology, microbiology, virology, infectious diseases, and computational modeling.
 
-## Affiliations and Networks
+<div align="center">
 
-- [Justus Liebig University Giessen (JLU)](https://www.uni-giessen.de/)
-- [Max Planck Institute for Terrestrial Microbiology](https://www.mpi-marburg.mpg.de/person/138545/221238)
-- Member of [PhageNet DZIF Network](https://www.dzif.de/)
-- Official member of the [European Virus Bioinformatics Center (EVBC)](https://evbc.uni-jena.de/)
+**Explore our research and software**
 
-## Contact and Further Information
+[Research Group Website](https://www.uni-giessen.de/de/fbz/fb08/Inst/msbid) · [GitHub Repositories](https://github.com/MSBIDynamics)
 
-- **Research group website:** https://www.uni-giessen.de/de/fbz/fb08/Inst/msbid
-- **GitHub organization:** https://github.com/MSBIDynamics
+*MSBID — Justus Liebig University Giessen*
 
-For research inquiries and collaborations, please visit our institutional website.
-
----
-
-*MSBID — Mathematical Systems Biology of Infection Dynamics, Justus Liebig University Giessen.*
+</div>
