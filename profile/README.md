@@ -20,21 +20,10 @@
 
 <div align="center">
 
-`SYSTEMS BIOLOGY` `GENOME-SCALE MODELS` `MICROBIOME`
-`HOST–PATHOGEN` `VIRAL METABOLISM` `AI & MACHINE LEARNING`
+`SYSTEMS BIOLOGY` `GENOME-SCALE MODELS` `HOST–PATHOGEN` 
+`VIRAL METABOLISM` `Phage–bacteria interactions` `AI & Deep LEARNING`
 
 </div>
-
-We investigate the microbial ecosystem of the human respiratory tract and its interactions with the host. Our research combines genome-scale metabolic modeling, microbial community modeling, mathematical approaches, and machine learning to understand infection dynamics.
-
-| Research direction | Focus |
-|---|---|
-| Respiratory microbiome | Microbial communities and ecological dynamics |
-| Metabolic modeling | GEM reconstruction, curation and analysis |
-| Host–pathogen interactions | Integration of host and pathogen metabolism |
-| Viral metabolism | Viral biomass objective functions |
-| Phage–bacteria interactions | Microbial interactions and phage applications |
-| AI and machine learning | Data-driven and mechanistic modeling |
 
 ---
 
